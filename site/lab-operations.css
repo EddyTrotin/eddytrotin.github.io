@@ -1,0 +1,90 @@
+/* Assistants. The relevant clause rises between the question and its grounded reply. */
+.ops-search,.ops-ticket,.ops-fleet,.ops-ci{width:min(84%,105cqh);letter-spacing:-.025em;line-height:1.2}
+.ops-search{display:grid;gap:3.3cqh;font-size:clamp(13px,3.8cqmin,23px);font-weight:500}
+.ops-ask,.ops-answer{padding:.68em .95em;background:var(--lc);color:var(--lp);border-radius:1.3em 1.3em 0 1.3em}
+.ops-ask{justify-self:end}
+.ops-books{display:grid;grid-template-columns:repeat(3,1fr);gap:3cqmin;width:94%;justify-self:center}
+.ops-books div{position:relative;display:grid;gap:1.1cqh;padding:2.2cqmin;background:var(--lp);font-size:clamp(12px,3.4cqmin,22px);border-radius:.3em;box-shadow:0 1cqmin 2cqmin #74351026;transition:opacity .32s,transform .56s var(--le),background .25s,color .25s}
+.ops-books div::after{content:'';position:absolute;top:0;right:0;width:3.5cqmin;height:3.5cqmin;background:linear-gradient(45deg,#d9cebc 48%,#e8bc9c 50%);border-radius:0 0 0 .22em}
+.ops-books small,.ops-answer strong,.ops-ticket-head,.ops-fields strong,.ops-replica span,.ops-axis{font:500 clamp(10px,2.4cqmin,15px)/1.15 GeistMono,monospace;letter-spacing:-.025em}
+.ops-books i{position:relative;font-size:clamp(11px,2.95cqmin,18px);font-style:normal;height:1.2em}
+.ops-books i:empty::after{content:'';position:absolute;top:24%;left:0;width:80%;height:.42em;border-block:1.5px solid currentColor;opacity:.36}
+.ops-answer{justify-self:start;display:flex;align-items:center;gap:.7em;background:var(--lp);color:var(--lc);border-radius:1.3em 1.3em 1.3em 0;animation:ops-reply .4s var(--le) backwards}
+.ops-answer strong{color:#185440;white-space:nowrap}
+[data-step="1"] .ops-books div:not(:nth-child(2)){opacity:.46;transform:scale(.94)}
+[data-step="1"] .ops-books div:nth-child(2){color:var(--lp);background:#17533e;transform:translateY(-.22em) scale(1.09)}
+[data-step="1"] .ops-answer{animation:ops-source .52s .24s var(--le) backwards}
+@keyframes ops-reply{from{opacity:0;transform:translateY(.7em)}}
+@keyframes ops-source{from{opacity:0;transform:translate(1em,-1em) scale(.96)}}
+
+/* A support ticket. Only the values change as the masking pass reaches each field. */
+.ops-ticket{position:relative;isolation:isolate;width:min(81%,91cqh);padding:3.2cqmin 4cqmin;box-shadow:0 2cqmin 4cqmin #7a411129;background:var(--lp);border-radius:5px}
+.ops-ticket-head,.ops-fields div{display:flex;align-items:center;gap:.6em}
+.ops-ticket-head b{margin-left:auto;color:#97350e;font-weight:550}
+#lab .ops-ticket-head svg{width:1.34em;height:1.34em}
+.ops-request{font-size:clamp(16px,4.4cqmin,27px);font-weight:540;letter-spacing:-.045em;line-height:1.06;margin-top:3cqmin;padding-bottom:2.5cqmin;border-bottom:1px dashed #1313104a;text-wrap:pretty}
+.ops-fields{display:grid;margin-top:2cqmin;gap:1.1cqmin;font-size:clamp(12px,3.1cqmin,20px)}
+.ops-fields div{justify-content:space-between}
+.ops-fields strong{border-radius:3px;padding:.32em .45em;font-size:clamp(11px,2.8cqmin,17px);background:#ffdfd1;color:#76290c}
+[data-step="1"] .ops-fields strong{background:#145642;color:#fff;animation:ops-token .48s calc(.09s + .12s * var(--ops-order)) var(--le) backwards}
+[data-step="1"] .ops-ticket-head b{color:#145642}
+[data-step="1"] .ops-fields::before{content:'';position:absolute;inset:43% 0 auto;height:1px;background:#1a7457;box-shadow:0 0 1em #11764f;opacity:0;animation:ops-scan .6s linear}
+@keyframes ops-token{from{opacity:0;transform:translateX(-1em)}}
+@keyframes ops-scan{0%{opacity:0}12%,85%{opacity:1}100%{opacity:0;transform:translateY(17cqh)}}
+
+/* Autoscaling. The incoming traffic is fixed, only the number of instances changes. */
+.ops-fleet{display:grid;text-align:center;--rack:#ff9b72}
+.ops-load{justify-self:center;font-weight:550;letter-spacing:-.07em;font-size:clamp(27px,7.8cqmin,54px);line-height:1}
+.ops-load small{font-size:.53em;letter-spacing:-.03em}
+#lab .ops-links{width:100%;height:10cqh;margin-block:1.4cqh;overflow:visible}
+#lab .ops-links g{color:var(--rack);transition:opacity .35s}
+.ops-links path{stroke-width:1.5;stroke-opacity:.55;vector-effect:non-scaling-stroke}
+.ops-links path+path{stroke-width:4;stroke-dasharray:12 110;stroke-opacity:0;animation:ops-flow .71s linear 3}
+@keyframes ops-flow{0%{stroke-dashoffset:14}15%,80%{stroke-opacity:1}100%{stroke-dashoffset:-100}}
+.ops-replicas{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));align-items:start}
+.ops-replica{display:grid;justify-items:center;gap:1.2cqh}
+.ops-machine{display:grid;width:72%;gap:.85cqmin;perspective:220px;opacity:1;transition:opacity .5s,transform .7s var(--le)}
+.ops-machine i{position:relative;display:flex;align-items:center;justify-content:space-between;padding-inline:9%;height:3.65cqmin;min-height:11px;border:1px solid currentColor;border-radius:.72cqmin;color:var(--rack);background:#0d2222;transition:color .4s,transform .7s var(--le)}
+.ops-machine i::before{content:'';height:39%;background:repeating-linear-gradient(90deg,currentColor 0 2px,transparent 2px 4px);width:38%;opacity:.8}
+.ops-machine i::after{content:'';width:1.1cqmin;aspect-ratio:1;border-radius:100%;background:currentColor;box-shadow:0 0 2cqmin currentColor}
+.ops-replica span{color:#d3dcd1;margin-top:.7cqh}
+.ops-replica strong{font-size:clamp(13px,3.95cqmin,25px);color:var(--rack);font-weight:540;white-space:nowrap;letter-spacing:-.04em}
+[data-step="0"] .ops-replica:not(:nth-child(2)){--rack:#b5c3c0}
+[data-step="0"] .ops-replica:not(:nth-child(2)) .ops-machine{opacity:.42;transform:scale(.87)}
+[data-step="0"] .ops-replica:not(:nth-child(2)) i::after{box-shadow:none;background:none;border:1px solid currentColor}
+#lab [data-step="0"] .ops-links g:not(:nth-child(2)){opacity:0}
+[data-step="1"] .ops-fleet{--rack:#b9fa98}
+[data-step="1"] .ops-links path+path{animation:ops-spread .7s .2s linear 3}
+@keyframes ops-spread{0%{stroke-dashoffset:14}15%,80%{stroke-opacity:1}100%{stroke-dashoffset:-100}}
+[data-step="1"] .ops-replica:not(:nth-child(2)) i{animation:ops-build .62s var(--le) backwards}
+[data-step="1"] .ops-replica:not(:nth-child(2)) i:nth-child(2){animation-delay:.06s}
+[data-step="1"] .ops-replica:not(:nth-child(2)) i:first-child{animation-delay:.12s}
+@keyframes ops-build{from{opacity:.1;transform:translateY(-2em) rotateX(72deg)}}
+
+/* Test runners. The time axis and job lengths stay constant. */
+.ops-ci{--label:22%;--lane:clamp(12px,3.1cqmin,20px);width:min(85%,105cqh)}
+.ops-time{display:flex;align-items:baseline;justify-content:space-between;font-size:clamp(16px,4.6cqmin,29px);font-weight:480;letter-spacing:-.04em;margin-bottom:3cqh}
+.ops-time strong{font-size:1.6em;font-weight:550;letter-spacing:-.06em;line-height:1;color:#ffab87}
+.ops-time s{font-size:.6em;color:#d0dbd9;letter-spacing:-.04em;font-weight:390}
+.ops-lane{display:grid;grid-template-columns:var(--label) 1fr;align-items:center;font-size:var(--lane)}
+.ops-lane div{position:relative;padding:.9cqh 0;background:linear-gradient(90deg,#dae3d82b 1px,transparent 1px) left center/25% auto;border-right:1px solid #dae3d82b}
+.ops-lane b{display:block;position:relative;text-align:center;padding:1.3cqh 0;border-radius:.75cqmin;color:#141817;font-weight:550;letter-spacing:-.03em;background:#ffc5a2;transform:translateX(var(--ops-start));transition:transform .68s var(--le) calc(var(--ops-order) * 70ms),background-color .42s}
+.ops-lane:nth-child(2) b{background:#ffab87}
+.ops-lane:nth-child(3) b{background:#ff976b}
+.ops-axis{margin:.8cqh 0 0 calc(var(--label) - .22em);display:flex;justify-content:space-between;color:#c6d6cb}
+[data-step="1"] .ops-lane b{transform:translateX(0);background:#c9faaf}
+[data-step="1"] .ops-lane:nth-child(2) b{background:#a9ef94}
+[data-step="1"] .ops-lane:nth-child(3) b{background:#8cda93}
+[data-step="1"] .ops-time strong{color:#b9fa98;animation:ops-gain .52s var(--le) backwards}
+@keyframes ops-gain{from{opacity:0;transform:translateY(.55em)}}
+
+@container(max-width:440px){
+  .ops-search,.ops-ticket,.ops-fleet,.ops-ci{width:88%}
+  .ops-books{width:100%;gap:2cqmin}
+  .ops-search{gap:3.1cqh}
+  .ops-ticket{padding:4cqmin}
+  .ops-fields{gap:1.65cqmin}
+  .ops-ci{--label:24%}
+  .ops-lane b{font-size:clamp(11px,3.5cqmin,15px)}
+  .ops-machine{width:80%}
+}

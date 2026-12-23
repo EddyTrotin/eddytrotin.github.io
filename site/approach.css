@@ -1,0 +1,39 @@
+/* Shared by the portfolio and the local copy preview. */
+.approach{
+  position:relative;overflow:clip;display:grid;grid-template-columns:48% 49%;
+  justify-content:space-between;align-items:center;
+  padding:clamp(50px,5vw,110px) var(--gut) clamp(36px,3vw,64px);
+  background:var(--ink);
+}
+.approach-copy{position:relative;z-index:1}
+.approach h2{font-size:clamp(54px,6.65vw,120px);line-height:.98;margin-bottom:clamp(25px,2.4vw,48px)}
+.approach-copy p{max-width:44ch;line-height:1.48;letter-spacing:-.02em;text-wrap:pretty;font-size:clamp(17px,1.45vw,26px)}
+.approach-copy p+p{margin-top:.85em;color:#bab9b4}
+.approach-art{position:relative;min-width:0}
+/* Keep the title and illustration still when comparing drafts. */
+.approach-text{display:grid}
+.approach-text>[data-copy]{grid-area:1/1}
+.approach-text>[aria-hidden=true]{visibility:hidden;pointer-events:none;user-select:none}
+
+/* The wing points back to the orange accents on the summit and the paper plane. */
+.falcon{width:111%;height:auto;margin-left:-9%;rotate:-5deg}
+@media(max-width:1000px){
+  .approach-copy p{font-size:16px}
+}
+@media(max-width:800px){
+  .approach{grid-template-columns:49% 46%;padding-block:54px 36px}
+  .approach h2{font-size:7.3vw;margin-bottom:22px}
+  .approach-copy p{font-size:clamp(15px,2.1vw,16px)}
+  .falcon{width:114%;margin-left:-7%}
+}
+@media(max-width:585px){
+  .approach{grid-template-columns:minmax(0,1fr);padding-block:42px 28px;gap:25px}
+  .approach h2{font-size:clamp(41px,12.7vw,68px)}
+  .approach-copy p{max-width:53ch;font-size:16px}
+  .approach-art{justify-self:center;width:min(100%,415px)}
+  .falcon{margin:0 0 0 -1%;width:104%}
+}
+@media(prefers-reduced-motion:no-preference){
+  .falcon{transition:translate 1.35s var(--ease),rotate 1.4s var(--ease)}
+  .approach-art:not(.shown) .falcon{translate:37% 22%;rotate:8deg}
+}

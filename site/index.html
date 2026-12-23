@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="en" data-scene="nuit">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0b0e16">
+  <title>Eddy Trotin — Product &amp; Software Engineer</title>
+  <meta name="description" content="Eddy Trotin, Product &amp; Software Engineer. I build AI products and software for retail, sales teams and healthcare.">
+  <link rel="icon" href="assets/et.svg" type="image/svg+xml">
+  <script>
+    // A cross-origin preload would be blocked when opening the HTML directly from disk.
+    if (location.protocol !== 'file:') {
+      const font = document.createElement('link');
+      Object.assign(font, {rel:'preload', as:'font', type:'font/woff2', href:'fonts/geist.woff2', crossOrigin:'anonymous'});
+      document.head.append(font);
+    }
+  </script>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="approach.css">
+  <link rel="stylesheet" href="ridge.css">
+  <link rel="stylesheet" href="lab.css">
+  <link rel="stylesheet" href="lab-performance.css">
+  <link rel="stylesheet" href="lab-operations.css">
+  <link rel="preload" href="assets/nuit.webp" as="image" fetchpriority="high">
+  <link rel="preload" href="assets/valley.webp" as="image">
+  <link rel="preload" href="assets/sommet.webp" as="image">
+  <link rel="preload" href="assets/alpiniste.webp" as="image">
+  <script defer src="content.js"></script>
+  <script defer src="app.js"></script>
+  <script defer src="motion.js"></script>
+  <script defer src="lab-performance.js"></script>
+  <script defer src="lab-operations.js"></script>
+  <script defer src="lab.js"></script>
+  <script defer src="plane.js"></script>
+</head>
+<body>
+  <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="out" viewBox="0 0 24 24"><path d="M4.5 19.5 19 5M5 5h14v14"/></symbol>
+    <symbol id="down" viewBox="0 0 24 24"><path d="M12 2v19M4.5 13.5 12 21l7.5-7.5"/></symbol>
+    <symbol id="et" viewBox="0 0 56 26"><g fill="currentColor" transform="translate(6 0) skewX(-13)"><path d="M0 0h24v6H0zM0 10h20v6H0zM0 20h24v6H0zM27 0h23v6h-8v20h-7V6h-8z"/></g></symbol>
+    <symbol id="cross" viewBox="0 0 24 24"><path d="m5 5 14 14m0-14L5 19"/></symbol>
+    <symbol id="copy" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M15.5 5v-.5A1.5 1.5 0 0 0 14 3H5a2 2 0 0 0-2 2v9a1.5 1.5 0 0 0 1.5 1.5H5"/></symbol>
+  </svg>
+  <a class="skip" href="#projets">Skip to work</a>
+  <header id="header">
+    <div class="topbar">
+      <a class="logo" href="#accueil" aria-label="Eddy Trotin"><svg aria-hidden="true"><use href="#et"/></svg></a>
+      <nav id="navigation" aria-label="Navigation">
+        <a href="#accueil" aria-current="location">Home</a>
+        <a href="#ai">Approach</a>
+        <a href="#projets">Work</a>
+        <a href="#expertise">Expertise</a>
+        <a href="#profil">About</a>
+      </nav>
+      <div class="actions">
+        <a href="mailto:dev.eddy.trotin@outlook.com" class="pill contact-link"><span>Get in touch</span><svg class="icon" aria-hidden="true"><use href="#out"/></svg></a>
+        <button id="menu" aria-label="Menu" aria-controls="navigation" aria-expanded="false"><span></span><span></span></button>
+      </div>
+    </div>
+    <div class="progress"></div>
+  </header>
+  <main>
+    <section class="hero" id="accueil" aria-labelledby="name">
+      <div class="stage">
+        <div class="sky" aria-hidden="true"></div>
+        <div class="skyline" aria-hidden="true"></div>
+        <div class="night" aria-hidden="true"></div>
+        <div class="intro">
+          <p class="role">
+            <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 0v32M0 16h32M4.7 4.7l22.6 22.6M4.7 27.3 27.3 4.7"/></svg>
+            <span>Product &amp; Software Engineer</span>
+          </p>
+          <h1 id="name" aria-label="Eddy Trotin"><span class="reel" aria-hidden="true"><span>Eddy</span> <span>Trotin</span></span></h1>
+        </div>
+        <canvas id="flight" aria-hidden="true"></canvas>
+        <div class="range" aria-hidden="true">
+          <img src="assets/valley.webp" width="1672" height="941" alt="" fetchpriority="high">
+          <div class="shade"></div>
+        </div>
+        <div class="veil" aria-hidden="true"></div>
+        <div class="outcrop" aria-hidden="true">
+          <img class="rock" src="assets/sommet.webp" width="2098" height="749" fetchpriority="high" alt="">
+          <img class="climber" src="assets/alpiniste.webp" width="973" height="1616" fetchpriority="high" alt="">
+        </div>
+        <div class="foot-shade" aria-hidden="true"></div>
+        <div class="hero-base">
+          <div class="socials">
+            <a class="ext" href="https://github.com/eddytrotin" target="_blank" rel="noopener noreferrer">GitHub<svg class="icon" aria-hidden="true"><use href="#out"/></svg></a>
+            <a class="ext" href="https://linkedin.com/in/eddy-trotin" target="_blank" rel="noopener noreferrer">LinkedIn<svg class="icon" aria-hidden="true"><use href="#out"/></svg></a>
+          </div>
+          <a class="explore" href="#references" aria-label="Explore"><span class="scroll-icon"><svg class="icon" aria-hidden="true"><use href="#down"/></svg></span></a>
+        </div>
+      </div>
+    </section>
+    <div id="references" class="references">
+      <div class="reveal" role="group" aria-labelledby="references-title">
+        <p class="mono" id="references-title">Trusted by</p>
+        <ul class="partners" role="list">
+          <li><span><img src="assets/partners/kering.svg" width="160" height="54" alt="Kering"><img src="assets/partners/kering-color.svg" alt=""></span></li>
+          <li><span><img src="assets/partners/auchan.svg" width="128" height="31" alt="Auchan"><img src="assets/partners/auchan-color.svg" alt=""></span></li>
+          <li><span><img src="assets/partners/hubspot.svg" width="134" height="38" alt="HubSpot"><img src="assets/partners/hubspot-color.svg" alt=""></span></li>
+          <li><span><img src="assets/partners/linagora.svg" width="134" height="31" alt="LINAGORA"><img src="assets/partners/linagora-color.svg" alt=""></span></li>
+          <li><span><img src="assets/partners/lemlist.svg" width="124" height="31" alt="Lemlist"><img src="assets/partners/lemlist-color.svg" alt=""></span></li>
+          <li><span><img src="assets/partners/fasst.svg" width="126" height="58" alt="FASST"><img src="assets/partners/fasst-color.svg" alt=""></span></li>
+        </ul>
+      </div>
+    </div>
+    <section class="approach" id="ai" aria-labelledby="approach-title">
+      <div class="approach-copy reveal">
+        <h2 id="approach-title">From code<br>to product</h2>
+        <div class="approach-text">
+          <div>
+            <p>I nearly put Software before Product at the top of this page. Then I thought about where my time goes these days.</p>
+            <p>I can put hundreds of AI agents to work on the next release, so the decision I care most about is what the users really need and what to leave out.</p>
+          </div>
+        </div>
+      </div>
+      <div class="approach-art reveal" aria-hidden="true"><img class="falcon" src="assets/falcon.webp" alt="" width="1536" height="1024" loading="lazy" decoding="async" fetchpriority="low"></div>
+    </section>
+    <section class="section work" id="projets" aria-labelledby="work-title">
+      <div class="section-head reveal">
+        <h2 id="work-title">Projects</h2>
+      </div>
+      <ul id="projects-list" role="list"></ul>
+      <noscript>Kering &amp; Auchan Retail · HubSpot &amp; Lemlist · OpenPaaS · Healthcare platforms</noscript>
+    </section>
+    <section class="section expertise" id="expertise" aria-labelledby="skills-title">
+      <div class="section-head reveal">
+        <h2 id="skills-title">Expertise</h2>
+      </div>
+      <div id="lab"></div>
+    </section>
+    <section class="section profile" id="profil" aria-labelledby="profile-title">
+      <div class="trace"><img src="assets/trace.webp" loading="lazy" width="1122" height="1402" alt=""></div>
+      <div class="bio">
+        <div class="section-head reveal">
+          <h2 id="profile-title">I’m Eddy</h2>
+        </div>
+        <p class="lead reveal">I’m happiest when I can follow a feature all the way from a sketch to the first person using it.</p>
+        <p class="reveal">I’ve spent the past decade building software for startups and worldwide companies. I’ve led development teams, managed budgets and contributed to open source.<br>Now pushing frontier applied AI to build awesome products&nbsp;!</p>
+        <div class="stats reveal">
+          <div><strong>10<span>+</span></strong><span>Years of experience</span></div>
+          <div><strong>40<span>+</span></strong><span>Projects delivered</span></div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer id="contact">
+    <div class="dusk" aria-hidden="true">
+      <img src="assets/crepuscule.webp" alt="" width="1860" height="845" loading="lazy">
+    </div>
+    <div class="footer-body">
+      <a href="mailto:dev.eddy.trotin@outlook.com" class="invitation">
+        <span class="call"><span><span>Let’s</span></span><span><span>talk.</span></span></span>
+        <canvas id="plane" aria-hidden="true"></canvas>
+      </a>
+      <div class="mail-row reveal">
+        <a href="mailto:dev.eddy.trotin@outlook.com">dev.eddy.trotin@outlook.com</a>
+        <button id="copy-email" aria-label="Copy email address"><svg class="icon" aria-hidden="true"><use href="#copy"/></svg></button>
+        <span id="feedback" role="status"></span>
+      </div>
+    </div>
+    <div class="footer-base">
+      <small>© <span id="year"></span> Eddy Trotin</small>
+      <div class="socials">
+        <a class="ext" href="https://github.com/eddytrotin" target="_blank" rel="noopener noreferrer">GitHub<svg class="icon" aria-hidden="true"><use href="#out"/></svg></a>
+        <a class="ext" href="https://linkedin.com/in/eddy-trotin" target="_blank" rel="noopener noreferrer">LinkedIn<svg class="icon" aria-hidden="true"><use href="#out"/></svg></a>
+      </div>
+      <a href="#accueil" class="back"><span>Back to top</span><svg class="icon" aria-hidden="true"><use href="#down"/></svg></a>
+    </div>
+  </footer>
+  <dialog id="project" aria-labelledby="project-title">
+    <button class="close" autofocus aria-label="Close project"><svg class="icon" aria-hidden="true"><use href="#cross"/></svg></button>
+    <div class="project-scroll">
+      <div id="project-body"><h2 id="project-title">Project</h2></div>
+      <button class="next"><span>Next project</span><svg class="icon" aria-hidden="true"><use href="#out"/></svg></button>
+    </div>
+  </dialog>
+</body>
+</html>
